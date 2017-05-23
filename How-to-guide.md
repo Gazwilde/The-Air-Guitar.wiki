@@ -14,4 +14,10 @@ Come out of the L P camera tracking sub patch, go to the right hand side camera 
 Go to note out at the bottom centre of the screen and set to IAC driver Bus 1.
 Open Logic or you chosen DAW, create an instrument track, insert the desired instrument plug in ensuring that the input is set to ICA driver Bus 1.
 
-Move cameras into position and start to move your hands as if playing the guitar. as you do this you should be able to see the Bangs showing for each hand registering as you move your hands. This will then produce sound from your chosen DAW 
+Move cameras into position and start to move your hands as if playing the guitar. as you do this you should be able to see the Bangs showing for each hand registering as you move your hands. This will then produce sound from your chosen DAW
+
+The two bangs ether side of the note out change the note patch from chords to solo mode.
+
+![](https://drive.google.com/drive/folders/0Bw3OWwI1QUTZbS1QQ1YxOGpMUjA)
+
+![make note](https://drive.google.com/drive/folders/0Bw3OWwI1QUTZbS1QQ1YxOGpMUjA)
