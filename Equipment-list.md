@@ -1,7 +1,6 @@
-![Camera ](https://drive.google.com/file/d/0Bw3OWwI1QUTZdXBvWDRremxkQTA/view)
 
 
-To control the Ultimate Air Guitar you will need two web cameras. The web cameras used in this project are Logitech C270 but any 720p web camera will be adequate. 
+To control the Ultimate Air Guitar you will need two web cameras. The web cameras used in this project are Logitech C270 but any 720p web camera will be adequate. (see Link below)
 
 https://drive.google.com/open?id=0Bw3OWwI1QUTZdXBvWDRremxkQTA
 
