@@ -8,6 +8,8 @@ Two different coloured gloves that are different colours to the background you a
 
 A computer running a DAW. This project used an Apple MacBook Pro and Logic. 
 
+Max MSP software.
+
 
 
 
