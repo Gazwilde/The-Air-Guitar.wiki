@@ -7,6 +7,8 @@ Download the Max MSP software. There are four options available as of the publis
 
 Once the software is installed, download the Max MSP patch Ultimate Guitar and plug in both USB Web cameras. when the patch has opened go to the left Camera tracking screen and click the toggle box. This should result in an X appearing in the box and the camera turning on. 
 
+![](http://imgur.com/hhZCFsf)
+
 https://drive.google.com/drive/folders/0Bw3OWwI1QUTZbS1QQ1YxOGpMUjA
 
 Next go to sub patch Labelled P Camera Tracking, on the left and side under the toggle.
