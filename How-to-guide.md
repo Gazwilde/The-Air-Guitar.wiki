@@ -1,11 +1,11 @@
-To build the Ultimate air guitar 
+To build the Ultimate Air Guitar 
 Download the Max MSP software. There are four options available as of the publishing date of this Wiki. 
 * Free Trail 
 * Permanent Licence $399
 * Annual licence $99 per year
 * Monthly $9.99 per month
 
-Once the software is installed, down load the Max MSP patch Ultimate Guitar and plug in both USB Web cameras. when the patch has opened go to the left Camera tracking screen and click the toggle box. This should result in an X appearing in the box and the camera turning on. 
+Once the software is installed, download the Max MSP patch Ultimate Guitar and plug in both USB Web cameras. when the patch has opened go to the left Camera tracking screen and click the toggle box. This should result in an X appearing in the box and the camera turning on. 
 
 https://drive.google.com/drive/folders/0Bw3OWwI1QUTZbS1QQ1YxOGpMUjA
 
