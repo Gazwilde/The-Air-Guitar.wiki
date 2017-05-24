@@ -7,10 +7,12 @@ Music therapy.
 
 Study into music therapy show the importance of music in helping babies, children and  adults.
 
-             " Music therapy is an established psychological clinical intervention, which is delivered by HCPC  __
-               registered music therapists to help people whose lives have been affected by injury, illness or __
-               disability through  supporting their psychological, emotional, cognitive, physical, communicative__
-               and social needs." 
+     " Music therapy is an established psychological clinical intervention, which is delivered by HCPC  __
+       registered music therapists to help people whose lives have been affected by injury, illness or __
+       disability through  supporting their psychological, emotional, cognitive, physical, communicative__
+       and social needs." (BAMT 2017)
+
+The ultimate air guitar could help people who have disability, illness or find it difficult to communicate through music therapy. The process of learning an instrument to play some of your favourite songs or write your own songs on guitar can be difficult. It takes finger dexterity and hours of practice. It is the goal of the Ultimate Air Guitar to allow children and adults, with or without disabilities or injuries to play and write songs and a building block to gaining a knowledge of music, music theory and playing an instrument.    
  
 
 Weeks
