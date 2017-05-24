@@ -4,11 +4,13 @@ This can also be used by someone who wants to play guitar but has a physical dis
 The idea was to track what each hand was doing to represent the motions of playing the fretboard and plucking strings. 
 
 Music therapy.
+
 Study into music therapy show the importance of music in helping babies, children and  adults.
-              _" Music therapy is an established psychological clinical intervention, which is delivered by HCPC  _
-               _registered music therapists to help people whose lives have been affected by injury, illness or _
-               _disability through  supporting their psychological, emotional, cognitive, physical, communicative_
-               _and social needs." _
+
+             " Music therapy is an established psychological clinical intervention, which is delivered by HCPC  __
+               registered music therapists to help people whose lives have been affected by injury, illness or __
+               disability through  supporting their psychological, emotional, cognitive, physical, communicative__
+               and social needs." 
  
 
 Weeks
