@@ -13,6 +13,8 @@ The right hand produces numbers one to six and the left hand produces numbers te
 
 In final sub patch, each possible number (72 possible combinations) then triggers another bang. In the sub patch each bang position represents a Midi Note number. When the bang occurs it sends the Midi Note number out via a outlet into the Make Note outlet. 
 
+![](https://github.com/Gazwilde/The-Air-Guitar/blob/master/72%20Midi%20bangs%20.png)
+
 The Make Note outlet is set to send IAC driver Midi information. This is then sent to the DAW instrument channel which triggers the midi note and produces the audio from the Midi note.
 
 As the colours pass through different sections of each camera different Midi notes are produced allowing for different sounds to be triggered.    
