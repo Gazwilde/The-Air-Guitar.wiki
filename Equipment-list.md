@@ -4,7 +4,7 @@ To control The-Air-Guitar you will need two web cameras. The web cameras used in
 
 https://drive.google.com/open?id=0Bw3OWwI1QUTZdXBvWDRremxkQTA
 
-Two different coloured gloves that are different colours to the background you are working in.
+A Pair of Orange coloured gloves that are different colours to the background you are working in.
 
 A computer running a DAW. This project used an Apple MacBook Pro and Logic. 
 
