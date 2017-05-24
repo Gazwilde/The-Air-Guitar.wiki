@@ -29,6 +29,8 @@ Open Logic or you chosen DAW, create an instrument track, insert the desired ins
 
 https://drive.google.com/drive/folders/0Bw3OWwI1QUTZbS1QQ1YxOGpMUjA
 
+Place the cameras 46cm apart and position yourself 40cm away from them in the centre. Make sure the cameras are facing forward and not pointing at you. 
+
 Move cameras into position and start to move your hands as if playing the guitar. as you do this you should be able to see the Bangs showing for each hand registering as you move your hands. This will then produce sound from your chosen DAW
 
 https://drive.google.com/drive/folders/0Bw3OWwI1QUTZbS1QQ1YxOGpMUjA
