@@ -7,6 +7,7 @@ The Virtual Air Guitar tracks using colour, two orange gloves. As the camera pic
 Currently the Virtual Air Guitar makes motion games and applications for Xbox One, Xbox 360, PS3, PC and Android (Virtual air guitar2005).
  
 Links 
+
 http://sciencenetlinks.com/science-news/science-updates/air-guitar/
 
 http://airguitar.tml.hut.fi/index.html
