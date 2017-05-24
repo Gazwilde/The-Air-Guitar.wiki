@@ -33,7 +33,8 @@ Place the cameras 46cm apart and position yourself 40cm away from them in the ce
 
 Move cameras into position and start to move your hands as if playing the guitar. as you do this you should be able to see the Bangs showing for each hand registering as you move your hands. This will then produce sound from your chosen DAW
 
-
+![](https://github.com/Gazwilde/The-Air-Guitar/blob/master/Screen%20Shot%202017-05-24%20at%2016.02.33.png)
 
 The two bangs ether side of the note out change the note patch from chords to solo mode.
 
+![](https://github.com/Gazwilde/The-Air-Guitar/blob/master/Screen%20Shot%202017-05-24%20at%2016.02.56.png)
